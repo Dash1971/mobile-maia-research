@@ -2,9 +2,11 @@
 
 **November 13, 2026 investigation · Updated November 15, 2026 · Mobile Maia research**
 
-> **November 23, 2026 follow-up.** We trained our own 3.5 MB model and compared
-> it with ChessQ Lite V4, Fenshot and Fenify on 88 new photos and 1,650 screen
-> boards: [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md). Its models are trained
+> **November 23, 2026 follow-up, updated November 29.** We trained our own
+> 3.5 MB model and compared it with ChessQ Lite V4, Fenshot and Fenify, first
+> on 88 new photos and 1,650 screen boards and then, with a newer reader, on
+> 228 book diagrams from pages held back from its training:
+> [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md). Its models are trained
 > partly on noncommercial artwork, and inclusion in Mobile Maia is pending a
 > licensing review. The findings below are unchanged.
 

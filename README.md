@@ -33,7 +33,10 @@ modestly; the remaining misses and sample limits are included.
 Follow-up, November 23, 2026: [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md). We trained
 our own 3.5 MB model and compared it with ChessQ Lite V4, Fenshot and Fenify.
 Its models are trained partly on noncommercial artwork; inclusion in Mobile
-Maia is pending a licensing review.
+Maia is pending a licensing review. Updated November 29, 2026 with a newer
+reader: of 228 book diagrams on pages held back from its training it
+read 208 exactly, ChessQ Lite V4 161, Fenify 144 and Fenshot 80. It had
+trained on other pages of the same books; the others had not seen them.
 
 The original model search shelved offline scanning. Follow-up tests now find
 **ChessQ Lite V4 INT8 accuracy acceptable on our twelve-photo test set**:
