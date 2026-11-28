@@ -2,7 +2,7 @@
 
 [Visual report and decision](REPORT.md)
 
-Follow-up, November 23, 2026, updated November 29: [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md), our own
+Follow-up, last updated November 29, 2026: [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md), our own
 3.5 MB model compared with ChessQ Lite V4, Fenshot and Fenify.
 
 The November 15 follow-up finds **V4 INT8 accuracy acceptable on this test set**,

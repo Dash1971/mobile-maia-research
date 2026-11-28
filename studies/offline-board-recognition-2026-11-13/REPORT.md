@@ -2,7 +2,7 @@
 
 **November 13, 2026 investigation · Updated November 15, 2026 · Mobile Maia research**
 
-> **November 23, 2026 follow-up, updated November 29.** We trained our own
+> **Follow-up, last updated November 29, 2026.** We trained our own
 > 3.5 MB model and compared it with ChessQ Lite V4, Fenshot and Fenify, first
 > on 88 new photos and 1,650 screen boards and then, with a newer reader, on
 > 228 book diagrams from pages held back from its training:

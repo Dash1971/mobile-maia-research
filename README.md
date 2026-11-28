@@ -15,6 +15,21 @@ results and match scores, with links to the full study and recorded data.
 
 ## Studies
 
+### Open Board Scanner: our own 3.5 MB board reader — November 29, 2026
+
+[Visual report and model comparison](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md) · [Models](https://github.com/Dash1971/open-board-scanner/releases/tag/models-v3) · [How it was built and every result](https://github.com/Dash1971/open-board-scanner/blob/main/README.md)
+
+We trained our own offline model for printed diagrams and screen boards and
+compared it with ChessQ Lite V4, Fenshot and Fenify. Of 228 book diagrams on
+pages held back from its training it read 208 exactly; ChessQ Lite V4 161,
+Fenify 144, Fenshot 80. Of 1,650 clean screen boards it read 1,611; Fenshot
+1,498. It had trained on other pages of the same books and on the same piece
+artwork; the others had not seen these books. Its models are trained partly on
+noncommercial artwork and on pages of books in copyright, and inclusion in
+Mobile Maia is pending a licensing review. First published November 23 with
+an earlier reader; the report and its code live in the
+[Open Board Scanner repository](https://github.com/Dash1971/open-board-scanner).
+
 ### Finding more brilliant moves — November 28, 2026
 
 [Visual report](studies/famous-brilliants-2026-11-28/REPORT.md) · [Interactive boards](https://mobilemaia.org/research/brilliant-moves/) · [Data and reproduction](studies/famous-brilliants-2026-11-28/README.md)
@@ -30,13 +45,8 @@ modestly; the remaining misses and sample limits are included.
 
 [Visual report and model comparison](studies/offline-board-recognition-2026-11-13/REPORT.md) · [Evidence and reproduction guide](studies/offline-board-recognition-2026-11-13/README.md)
 
-Follow-up, November 23, 2026: [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md). We trained
-our own 3.5 MB model and compared it with ChessQ Lite V4, Fenshot and Fenify.
-Its models are trained partly on noncommercial artwork; inclusion in Mobile
-Maia is pending a licensing review. Updated November 29, 2026 with a newer
-reader: of 228 book diagrams on pages held back from its training it
-read 208 exactly, ChessQ Lite V4 161, Fenify 144 and Fenshot 80. It had
-trained on other pages of the same books; the others had not seen them.
+Follow-up: we then trained our own 3.5 MB model. See
+[Open Board Scanner, November 29, 2026](#open-board-scanner-our-own-35-mb-board-reader--november-29-2026) above.
 
 The original model search shelved offline scanning. Follow-up tests now find
 **ChessQ Lite V4 INT8 accuracy acceptable on our twelve-photo test set**:
