@@ -4,8 +4,9 @@
 
 > **Follow-up, last updated November 29, 2026.** We trained our own
 > 3.5 MB model and compared it with ChessQ Lite V4, Fenshot and Fenify, first
-> on 88 new photos and 1,650 screen boards and then, with a newer reader, on
-> 228 book diagrams from pages held back from its training:
+> on 88 new photos and 1,650 screen boards and then, with newer readers, on
+> 1,430 book diagrams kept out of its training, 454 of them from books it
+> never trained on:
 > [Open Board Scanner report](https://github.com/Dash1971/open-board-scanner/blob/main/REPORT.md). Its models are trained
 > partly on noncommercial artwork, and inclusion in Mobile Maia is pending a
 > licensing review. The findings below are unchanged.
