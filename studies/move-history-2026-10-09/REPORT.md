@@ -20,7 +20,15 @@ Two findings inform the decision:
 These findings address different objectives. Better prediction on positions
 from human games does not guarantee a more varied opponent when the model
 generates its own continuation. We have not established that history makes
-Maia tactically weaker or changes its full-game playing strength.
+Maia tactically weaker on average or changes its full-game playing strength.
+
+**Follow-up, 2 December 2026:** a
+[missed queen-capture case study](followups/queen-capture-2026-12-02/README.md)
+finds a substantial adverse effect on one exact endgame path: at equal 2600
+rating inputs, history raises the raw probability of missing an immediate
+drawing capture from **1.89% to 32.82%**. Original game settings are unknown;
+the premove explanation remains a hypothesis. This retrospective diagnostic
+does not change the original broad-study estimates or establish their cause.
 
 ## What changed originally, and what upstream says
 

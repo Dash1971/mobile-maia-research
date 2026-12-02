@@ -108,6 +108,12 @@ History improved average human-move prediction but strongly reinforced copying i
 
 The study includes 20,160 main human-game positions, 4,000 opening positions, 384 tactical diagnostics and 1,000 targeted Stonewall opening trials. It does not establish a change in full-game Elo or claim an explicit upstream recommendation against history.
 
+Follow-up, 2 December 2026: a [missed queen capture in an endgame drill](studies/move-history-2026-10-09/followups/queen-capture-2026-12-02/README.md).
+At equal 2600 rating inputs, actual history raises the reconstructed raw miss
+probability from 1.89% to 32.82%. The supplied PGN, rating/sampling sensitivity,
+reproduction tools and unconfirmed premove hypothesis are included. This is a
+single-position diagnostic; original game settings remain unknown.
+
 <a id="how-we-rate-the-bots-in-mute-chess"></a>
 <a id="original-bot-rating-calibration-dataset--31-october-2026"></a>
 
