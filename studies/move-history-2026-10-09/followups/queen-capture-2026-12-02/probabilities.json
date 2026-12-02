@@ -1,0 +1,2922 @@
+{
+  "modelSha256": "3454b03ae78baa64a87b345fdb1a457265d912caec531039b074f07eda0d8010",
+  "modelBytes": 316034244,
+  "runtime": "1.31.1",
+  "numpy": "2.5.4",
+  "chess": "1.11.2",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "referenceChecks": [
+    {
+      "name": "initial-1500",
+      "maximumLogitError": 2.0072729492781605e-05
+    },
+    {
+      "name": "after-e4-black-1600-vs-2100",
+      "maximumLogitError": 2.6695214842220594e-05
+    },
+    {
+      "name": "ruy-lopez-middlegame-1800",
+      "maximumLogitError": 1.90562133788319e-05
+    },
+    {
+      "name": "black-promotion-1200",
+      "maximumLogitError": 2.6689672850466195e-05
+    }
+  ],
+  "upstreamHistoryTensorCasesPassed": 38,
+  "pgnSha256": "df810ba1f6688d85f267f668bb4218b983b1a05ac4a8a9d3b082d3bb3f69f611",
+  "fen": "5k2/4Q3/8/4K3/8/8/8/8 b - - 18 17",
+  "captureResult": "1/2-1/2",
+  "historyWindow": [
+    "8/8/7k/4Q3/4K3/8/8/8 w - - 11 14",
+    "8/8/7k/5Q2/4K3/8/8/8 b - - 12 14",
+    "8/6k1/8/5Q2/4K3/8/8/8 w - - 13 15",
+    "8/6k1/8/4KQ2/8/8/8/8 b - - 14 15",
+    "6k1/8/8/4KQ2/8/8/8/8 w - - 15 16",
+    "6k1/3Q4/8/4K3/8/8/8/8 b - - 16 16",
+    "5k2/3Q4/8/4K3/8/8/8/8 w - - 17 17",
+    "5k2/4Q3/8/4K3/8/8/8/8 b - - 18 17"
+  ],
+  "runs": [
+    {
+      "rating": 600,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.58772850036621,
+          "rawProbability": 0.13085705063014239
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.481130599975586,
+          "rawProbability": 0.8691429493698576
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.13085705063014239,
+            "f8e7": 0.8691429493698576
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.13085705063014239,
+            "f8e7": 0.8691429493698576
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.13085705063014239,
+            "f8e7": 0.8691429493698576
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.08574336365535994,
+            "f8e7": 0.9142566363446399
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 700,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.62373161315918,
+          "rawProbability": 0.16404118299828116
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.252193450927734,
+          "rawProbability": 0.8359588170017188
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.16404118299828116,
+            "f8e7": 0.8359588170017188
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.16404118299828116,
+            "f8e7": 0.8359588170017188
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.16404118299828116,
+            "f8e7": 0.8359588170017188
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.11551784712043212,
+            "f8e7": 0.8844821528795679
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 800,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.615726470947266,
+          "rawProbability": 0.19140943529708754
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.056604385375977,
+          "rawProbability": 0.8085905647029125
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.19140943529708754,
+            "f8e7": 0.8085905647029125
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.19140943529708754,
+            "f8e7": 0.8085905647029125
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.19140943529708754,
+            "f8e7": 0.8085905647029125
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.1417175324658666,
+            "f8e7": 0.8582824675341333
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.05306284168936239,
+            "f8e7": 0.9469371583106375
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 900,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.62197494506836,
+          "rawProbability": 0.20666379418544603
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.96712875366211,
+          "rawProbability": 0.793336205814554
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.20666379418544603,
+            "f8e7": 0.793336205814554
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.20666379418544603,
+            "f8e7": 0.793336205814554
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.20666379418544603,
+            "f8e7": 0.793336205814554
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.1569045842276393,
+            "f8e7": 0.8430954157723608
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0635477097633373,
+            "f8e7": 0.9364522902366627
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1000,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.602075576782227,
+          "rawProbability": 0.209456416277992
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.930280685424805,
+          "rawProbability": 0.7905435837220081
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.209456416277992,
+            "f8e7": 0.7905435837220081
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.209456416277992,
+            "f8e7": 0.7905435837220081
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.209456416277992,
+            "f8e7": 0.7905435837220081
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.15972758320242492,
+            "f8e7": 0.8402724167975751
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.06559501668798758,
+            "f8e7": 0.9344049833120125
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1100,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.558250427246094,
+          "rawProbability": 0.20576555494708093
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.908891677856445,
+          "rawProbability": 0.7942344450529191
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.20576555494708093,
+            "f8e7": 0.7942344450529191
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.20576555494708093,
+            "f8e7": 0.7942344450529191
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.20576555494708093,
+            "f8e7": 0.7942344450529191
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.15599933168569438,
+            "f8e7": 0.8440006683143058
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.06289772099655565,
+            "f8e7": 0.9371022790034443
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1200,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.495065689086914,
+          "rawProbability": 0.19638303843663396
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.90412139892578,
+          "rawProbability": 0.8036169615633662
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.19638303843663396,
+            "f8e7": 0.8036169615633662
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.19638303843663396,
+            "f8e7": 0.8036169615633662
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.19638303843663396,
+            "f8e7": 0.8036169615633662
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.14662514157602272,
+            "f8e7": 0.8533748584239773
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.05635327961247979,
+            "f8e7": 0.9436467203875202
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1300,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.402843475341797,
+          "rawProbability": 0.17744782762231076
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.93657875061035,
+          "rawProbability": 0.8225521723776893
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.17744782762231076,
+            "f8e7": 0.8225521723776893
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.17744782762231076,
+            "f8e7": 0.8225521723776893
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.17744782762231076,
+            "f8e7": 0.8225521723776893
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.12817758179892486,
+            "f8e7": 0.8718224182010751
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1400,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.302364349365234,
+          "rawProbability": 0.1551314616654047
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.997272491455078,
+          "rawProbability": 0.8448685383345953
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.1551314616654047,
+            "f8e7": 0.8448685383345953
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.1551314616654047,
+            "f8e7": 0.8448685383345953
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.1551314616654047,
+            "f8e7": 0.8448685383345953
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.10729873092238613,
+            "f8e7": 0.8927012690776138
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1500,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.23822784423828,
+          "rawProbability": 0.13797310370415786
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.07045555114746,
+          "rawProbability": 0.8620268962958421
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.13797310370415786,
+            "f8e7": 0.8620268962958421
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.13797310370415786,
+            "f8e7": 0.8620268962958421
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.13797310370415786,
+            "f8e7": 0.8620268962958421
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.09193078609259124,
+            "f8e7": 0.9080692139074087
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1600,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.185199737548828,
+          "rawProbability": 0.1207434384432784
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.170608520507812,
+          "rawProbability": 0.8792565615567217
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.1207434384432784,
+            "f8e7": 0.8792565615567217
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.1207434384432784,
+            "f8e7": 0.8792565615567217
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.1207434384432784,
+            "f8e7": 0.8792565615567217
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.07714673565807681,
+            "f8e7": 0.9228532643419233
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1700,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.151081085205078,
+          "rawProbability": 0.10578362876940232
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.285633087158203,
+          "rawProbability": 0.8942163712305976
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.10578362876940232,
+            "f8e7": 0.8942163712305976
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.10578362876940232,
+            "f8e7": 0.8942163712305976
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.10578362876940232,
+            "f8e7": 0.8942163712305976
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0648766905618688,
+            "f8e7": 0.9351233094381313
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1800,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.096786499023438,
+          "rawProbability": 0.09147923018020272
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.392492294311523,
+          "rawProbability": 0.9085207698197972
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.09147923018020272,
+            "f8e7": 0.9085207698197972
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.09147923018020272,
+            "f8e7": 0.9085207698197972
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.05367532883992679,
+            "f8e7": 0.9463246711600731
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1900,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 19.018657684326172,
+          "rawProbability": 0.07847131906896643
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.481958389282227,
+          "rawProbability": 0.9215286809310336
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.07847131906896643,
+            "f8e7": 0.9215286809310336
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.07847131906896643,
+            "f8e7": 0.9215286809310336
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2000,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.95651626586914,
+          "rawProbability": 0.06540728242486131
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.61599349975586,
+          "rawProbability": 0.9345927175751386
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.06540728242486131,
+            "f8e7": 0.9345927175751386
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.06540728242486131,
+            "f8e7": 0.9345927175751386
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2100,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.871875762939453,
+          "rawProbability": 0.05237758991108401
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.767353057861328,
+          "rawProbability": 0.947622410088916
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.05237758991108401,
+            "f8e7": 0.947622410088916
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.05237758991108401,
+            "f8e7": 0.947622410088916
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2200,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.768251419067383,
+          "rawProbability": 0.04163126531811033
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.904632568359375,
+          "rawProbability": 0.9583687346818897
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.04163126531811033,
+            "f8e7": 0.9583687346818897
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2300,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.675697326660156,
+          "rawProbability": 0.033696659259752224
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 22.031776428222656,
+          "rawProbability": 0.9663033407402477
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.033696659259752224,
+            "f8e7": 0.9663033407402477
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2400,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.603992462158203,
+          "rawProbability": 0.02796720391231674
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 22.1523494720459,
+          "rawProbability": 0.9720327960876833
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.02796720391231674,
+            "f8e7": 0.9720327960876833
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2500,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.56554412841797,
+          "rawProbability": 0.0235775050585374
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 22.289146423339844,
+          "rawProbability": 0.9764224949414626
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0235775050585374,
+            "f8e7": 0.9764224949414626
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2600,
+      "history": false,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 18.540203094482422,
+          "rawProbability": 0.01893501005069629
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 22.487829208374023,
+          "rawProbability": 0.9810649899493038
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.01893501005069629,
+            "f8e7": 0.9810649899493038
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 600,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.502544403076172,
+          "rawProbability": 0.20269491246067672
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.872079849243164,
+          "rawProbability": 0.7973050875393233
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.20269491246067672,
+            "f8e7": 0.7973050875393233
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.20269491246067672,
+            "f8e7": 0.7973050875393233
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.20269491246067672,
+            "f8e7": 0.7973050875393233
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.15291493842577059,
+            "f8e7": 0.8470850615742295
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.06070686084517686,
+            "f8e7": 0.9392931391548232
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 700,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.670654296875,
+          "rawProbability": 0.2893058090647164
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.569412231445312,
+          "rawProbability": 0.7106941909352836
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.2893058090647164,
+            "f8e7": 0.7106941909352836
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.2893058090647164,
+            "f8e7": 0.7106941909352836
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.2893058090647164,
+            "f8e7": 0.7106941909352836
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.2453723829284882,
+            "f8e7": 0.7546276170715118
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.14215372562941278,
+            "f8e7": 0.8578462743705872
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 800,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.733531951904297,
+          "rawProbability": 0.35810617941810435
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.31712532043457,
+          "rawProbability": 0.6418938205818956
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.35810617941810435,
+            "f8e7": 0.6418938205818956
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.35810617941810435,
+            "f8e7": 0.6418938205818956
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.35810617941810435,
+            "f8e7": 0.6418938205818956
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.32530627792305183,
+            "f8e7": 0.6746937220769481
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.2373638711651125,
+            "f8e7": 0.7626361288348874
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 900,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.735219955444336,
+          "rawProbability": 0.4008547149704306
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.13712501525879,
+          "rawProbability": 0.5991452850295694
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.4008547149704306,
+            "f8e7": 0.5991452850295694
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4008547149704306,
+            "f8e7": 0.5991452850295694
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.4008547149704306,
+            "f8e7": 0.5991452850295694
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.376981212048294,
+            "f8e7": 0.6230187879517061
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3092110878300767,
+            "f8e7": 0.6907889121699232
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1000,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.71236228942871,
+          "rawProbability": 0.4315584512880315
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.987857818603516,
+          "rawProbability": 0.5684415487119686
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.4315584512880315,
+            "f8e7": 0.5684415487119686
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4315584512880315,
+            "f8e7": 0.5684415487119686
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.4315584512880315,
+            "f8e7": 0.5684415487119686
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4147484867660002,
+            "f8e7": 0.5852515132339998
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.36563450645839446,
+            "f8e7": 0.6343654935416054
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1100,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.684009552001953,
+          "rawProbability": 0.45691236576077476
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.856788635253906,
+          "rawProbability": 0.5430876342392251
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.45691236576077476,
+            "f8e7": 0.5430876342392251
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.45691236576077476,
+            "f8e7": 0.5430876342392251
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.45691236576077476,
+            "f8e7": 0.5430876342392251
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.44621543789106194,
+            "f8e7": 0.5537845621089381
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.41445996693886533,
+            "f8e7": 0.5855400330611347
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1200,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.65636444091797,
+          "rawProbability": 0.47879157218756313
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.741249084472656,
+          "rawProbability": 0.5212084278124368
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.47879157218756313,
+            "f8e7": 0.5212084278124368
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.47879157218756313,
+            "f8e7": 0.5212084278124368
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.47879157218756313,
+            "f8e7": 0.5212084278124368
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.473498408110618,
+            "f8e7": 0.526501591889382
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4576593232820744,
+            "f8e7": 0.5423406767179256
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1300,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.631057739257812,
+          "rawProbability": 0.4963336648032671
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.645723342895508,
+          "rawProbability": 0.503666335196733
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.4963336648032671,
+            "f8e7": 0.503666335196733
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4963336648032671,
+            "f8e7": 0.503666335196733
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.4963336648032671,
+            "f8e7": 0.503666335196733
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.495417127206767,
+            "f8e7": 0.5045828727932331
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4926677238487623,
+            "f8e7": 0.5073322761512378
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1400,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.607786178588867,
+          "rawProbability": 0.5083109829645892
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.574539184570312,
+          "rawProbability": 0.4916890170354108
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.5083109829645892,
+            "f8e7": 0.4916890170354108
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5083109829645892,
+            "f8e7": 0.4916890170354108
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.5083109829645892,
+            "f8e7": 0.4916890170354108
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5103881905283392,
+            "f8e7": 0.4896118094716609
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5166173747188493,
+            "f8e7": 0.4833826252811507
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 1.0,
+            "f8e7": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1500,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.58553123474121,
+          "rawProbability": 0.5148834115310806
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.52597999572754,
+          "rawProbability": 0.48511658846891936
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.5148834115310806,
+            "f8e7": 0.48511658846891936
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5148834115310806,
+            "f8e7": 0.48511658846891936
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.5148834115310806,
+            "f8e7": 0.48511658846891936
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5186011736264098,
+            "f8e7": 0.4813988263735902
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5297404711086489,
+            "f8e7": 0.4702595288913511
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 1.0,
+            "f8e7": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1600,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.5626163482666,
+          "rawProbability": 0.5164978198424478
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.496601104736328,
+          "rawProbability": 0.4835021801575522
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.5164978198424478,
+            "f8e7": 0.4835021801575522
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5164978198424478,
+            "f8e7": 0.4835021801575522
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.5164978198424478,
+            "f8e7": 0.4835021801575522
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5206180652194085,
+            "f8e7": 0.4793819347805916
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5329597559951751,
+            "f8e7": 0.4670402440048249
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 1.0,
+            "f8e7": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1700,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.537151336669922,
+          "rawProbability": 0.5129937472895956
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.485164642333984,
+          "rawProbability": 0.48700625271040454
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.5129937472895956,
+            "f8e7": 0.48700625271040454
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5129937472895956,
+            "f8e7": 0.48700625271040454
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.5129937472895956,
+            "f8e7": 0.48700625271040454
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5162401274297487,
+            "f8e7": 0.4837598725702513
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5259699557728189,
+            "f8e7": 0.474030044227181
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 1.0,
+            "f8e7": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1800,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.508216857910156,
+          "rawProbability": 0.5038403709501411
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.492855072021484,
+          "rawProbability": 0.4961596290498589
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.5038403709501411,
+            "f8e7": 0.4961596290498589
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5038403709501411,
+            "f8e7": 0.4961596290498589
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.5038403709501411,
+            "f8e7": 0.4961596290498589
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5048004105882092,
+            "f8e7": 0.4951995894117909
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.5076802888108899,
+            "f8e7": 0.4923197111891102
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 1.0,
+            "f8e7": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 1900,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.4760799407959,
+          "rawProbability": 0.4885621954737474
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.521839141845703,
+          "rawProbability": 0.5114378045262525
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.4885621954737474,
+            "f8e7": 0.5114378045262525
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4885621954737474,
+            "f8e7": 0.5114378045262525
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.4885621954737474,
+            "f8e7": 0.5114378045262525
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.48570414713524646,
+            "f8e7": 0.5142958528647535
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4771363553438902,
+            "f8e7": 0.5228636446561098
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2000,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.44312286376953,
+          "rawProbability": 0.4668427468908356
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.575946807861328,
+          "rawProbability": 0.5331572531091644
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.4668427468908356,
+            "f8e7": 0.5331572531091644
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4668427468908356,
+            "f8e7": 0.5331572531091644
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.4668427468908356,
+            "f8e7": 0.5331572531091644
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4585876047526734,
+            "f8e7": 0.5414123952473266
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4339758425234308,
+            "f8e7": 0.5660241574765693
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2100,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.415210723876953,
+          "rawProbability": 0.4411608586134214
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.651662826538086,
+          "rawProbability": 0.5588391413865786
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.4411608586134214,
+            "f8e7": 0.5588391413865786
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.4411608586134214,
+            "f8e7": 0.5588391413865786
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.4411608586134214,
+            "f8e7": 0.5588391413865786
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.426641980692001,
+            "f8e7": 0.5733580193079989
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3839290879055922,
+            "f8e7": 0.6160709120944078
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2200,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.396503448486328,
+          "rawProbability": 0.41526051312380846
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.7387638092041,
+          "rawProbability": 0.5847394868761916
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.41526051312380846,
+            "f8e7": 0.5847394868761916
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.41526051312380846,
+            "f8e7": 0.5847394868761916
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.41526051312380846,
+            "f8e7": 0.5847394868761916
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3946457131861829,
+            "f8e7": 0.6053542868138172
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3352530724367891,
+            "f8e7": 0.664746927563211
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2300,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.38848114013672,
+          "rawProbability": 0.39140366736861354
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.829896926879883,
+          "rawProbability": 0.6085963326313865
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.39140366736861354,
+            "f8e7": 0.6085963326313865
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.39140366736861354,
+            "f8e7": 0.6085963326313865
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.39140366736861354,
+            "f8e7": 0.6085963326313865
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.36545391485918666,
+            "f8e7": 0.6345460851408132
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.29259135113440454,
+            "f8e7": 0.7074086488655955
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2400,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.38956069946289,
+          "rawProbability": 0.3714585398105151
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.915525436401367,
+          "rawProbability": 0.6285414601894849
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.3714585398105151,
+            "f8e7": 0.6285414601894849
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3714585398105151,
+            "f8e7": 0.6285414601894849
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.3714585398105151,
+            "f8e7": 0.6285414601894849
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3413113349046707,
+            "f8e7": 0.6586886650953293
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.2588547610366496,
+            "f8e7": 0.7411452389633504
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2500,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.38330078125,
+          "rawProbability": 0.35133671015749585
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 20.996469497680664,
+          "rawProbability": 0.6486632898425041
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.35133671015749585,
+            "f8e7": 0.6486632898425041
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.35133671015749585,
+            "f8e7": 0.6486632898425041
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.35133671015749585,
+            "f8e7": 0.6486632898425041
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.3172451823960338,
+            "f8e7": 0.6827548176039663
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.22682310344908668,
+            "f8e7": 0.7731768965509134
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rating": 2600,
+      "history": true,
+      "moves": [
+        {
+          "san": "Kg8",
+          "uci": "f8g8",
+          "logit": 20.3653564453125,
+          "rawProbability": 0.32815296603992333
+        },
+        {
+          "san": "Kxe7",
+          "uci": "f8e7",
+          "logit": 21.081907272338867,
+          "rawProbability": 0.6718470339600767
+        }
+      ],
+      "sampling": [
+        {
+          "temperature": 1,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.32815296603992333,
+            "f8e7": 0.6718470339600767
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.32815296603992333,
+            "f8e7": 0.6718470339600767
+          }
+        },
+        {
+          "temperature": 1,
+          "topP": 0.9,
+          "probabilities": {
+            "f8g8": 0.32815296603992333,
+            "f8e7": 0.6718470339600767
+          }
+        },
+        {
+          "temperature": 0.8,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.28993731019168995,
+            "f8e7": 0.71006268980831
+          }
+        },
+        {
+          "temperature": 0.5,
+          "topP": 0.95,
+          "probabilities": {
+            "f8g8": 0.1926158705854654,
+            "f8e7": 0.8073841294145346
+          }
+        },
+        {
+          "temperature": 0,
+          "topP": 1,
+          "probabilities": {
+            "f8g8": 0.0,
+            "f8e7": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "appCheckoutCommit": "b79e4a0e268168dd11e4cbd504914140b17cab7e",
+    "publishedPreviewBeta5Commit": "a44066147893007a864065ea4379da47de26031d",
+    "upstreamReferenceCommit": "1e13597c42d4858b7cfd7cfdae01e297263364b2",
+    "date": "2026-12-02",
+    "selfAndOpponentEloEqual": true,
+    "samplingImplementation": "lib/src/maia.dart MaiaEncoding.sampleLegalMove",
+    "unknownGameSettings": [
+      "Use move history",
+      "Temperature",
+      "Top-P"
+    ],
+    "limitations": [
+      "PGN has no sampling settings or actual random draw. These are reconstructed conditional model/sampler probabilities, not measured human error frequencies.",
+      "Shared CPU ONNX Runtime 1.31.1 versus Android 1.24.3. Four pinned upstream reference cases agree to within 0.000027 logit; history encoding matches all 38 upstream tensor cases.",
+      "No evidence here establishes the training-data cause of the history-mode difference."
+    ],
+    "appCodeChanged": false,
+    "appVersionInOriginalGame": "Not recorded in the PGN; cited app source is the inspected implementation, not a recovered installed-version identifier.",
+    "originalGameSamplingSettings": "Not recovered; history modes and sampling profiles are conditional reconstructions.",
+    "analysisDesign": "Retrospective diagnostic selected after an observed miss; 21 equal-rating inputs per mode on one fixed position. Not 42 independent chess positions."
+  }
+}

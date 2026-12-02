@@ -7,6 +7,11 @@ to audit recorded results after obtaining the publication bundle.
 
 ## Audit recorded results
 
+The [2 December queen-capture follow-up](followups/queen-capture-2026-12-02/README.md#reproduction-and-source-pins)
+has a separate small audit and inference script. It preserves the supplied game,
+42 rating/mode evaluations of one position and six sampling profiles per
+evaluation; it is not pooled with the original broad or Stonewall samples.
+
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install chess==1.11.2 numpy==2.5.3

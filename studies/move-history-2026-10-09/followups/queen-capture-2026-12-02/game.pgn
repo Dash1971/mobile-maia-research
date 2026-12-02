@@ -1,0 +1,16 @@
+[SetUp "1"]
+[FEN "2K1k3/2P5/8/8/3R4/8/8/6r1 w - - 0 1"]
+[Event "Mobile Maia Endgame Drill"]
+[Site "Mobile Maia"]
+[Date "2026.12.02"]
+[White "Player"]
+[Black "Maia 2600"]
+[Result "1-0"]
+[TimeControl "?"]
+[WhiteTimeControl "60+0"]
+[BlackTimeControl "90+0"]
+[XMobileMaiaDrill "lucena"]
+[XMobileMaiaDrillVariant "fixed"]
+[XMobileMaiaDrillMaiaTimeSeconds "90"]
+
+1. Re4+ { [%clk 0:01:00.000] } Kf7 { [%clk 0:01:29.447] } 2. Kb7 { [%clk 0:00:53.686] } Rb1+ { [%clk 0:01:29.076] } 3. Kc6 { [%clk 0:00:52.303] } Rc1+ { [%clk 0:01:27.934] } 4. Kb6 { [%clk 0:00:38.547] } Rb1+ { [%clk 0:01:26.984] } 5. Kc5 { [%clk 0:00:35.501] } Rc1+ { [%clk 0:01:26.032] } 6. Rc4 { [%clk 0:00:34.589] } Rxc4+ { [%clk 0:01:24.427] } 7. Kxc4 { [%clk 0:00:33.889] } Ke7 { [%clk 0:01:23.781] } 8. c8=Q { [%clk 0:00:32.623] } Kd6 { [%clk 0:01:22.828] } 9. Qc5+ { [%clk 0:00:31.320] } Ke6 { [%clk 0:01:21.694] } 10. Qd5+ { [%clk 0:00:29.781] } Ke7 { [%clk 0:01:21.179] } 11. Kd4 { [%clk 0:00:29.647] } Kf6 { [%clk 0:01:20.277] } 12. Qe5+ { [%clk 0:00:28.839] } Kg6 { [%clk 0:01:18.923] } 13. Ke4 { [%clk 0:00:28.834] } Kh6 { [%clk 0:01:18.214] } 14. Qf5 { [%clk 0:00:28.097] } Kg7 { [%clk 0:01:15.286] } 15. Ke5 { [%clk 0:00:28.092] } Kg8 { [%clk 0:01:14.774] } 16. Qd7 { [%clk 0:00:25.578] } Kf8 { [%clk 0:01:14.188] } 17. Qe7+ { [%clk 0:00:25.325] } Kg8 { [%clk 0:01:12.305] } 18. Kf6 { [%clk 0:00:22.241] } Kh8 { [%clk 0:01:11.711] } 19. Qg7# { [%clk 0:00:21.385] } 1-0

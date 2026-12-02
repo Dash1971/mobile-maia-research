@@ -11,6 +11,11 @@ against history.
 
 - [Combined report](REPORT.md): source review, broad evaluation, Stonewall
   follow-up, limitations and recommendation.
+- [Missed queen capture, 2 December 2026](followups/queen-capture-2026-12-02/README.md):
+  a supplied endgame-drill PGN and controlled 79M reconstruction. At equal 2600
+  rating inputs, history raises the raw missed-capture probability from 1.89%
+  to 32.82%. Includes sampling sensitivity, reproducible evidence and the
+  unconfirmed premove hypothesis; original game settings remain unknown.
 - [Reproduction guide](REPRODUCING.md): dependencies, downloads and commands.
 - [Broad-study protocol](broad-study/PROTOCOL.txt) and
   [summary](broad-study/results/summary.json): 20,160 main positions, 4,000
