@@ -4,7 +4,7 @@
 
 We compare Mobile Maia’s existing En Croissant-derived Brilliant detector with
 the proposed Open Brilly Finder integration. The report explains the purpose,
-results and planned adoption for Mobile Maia 2.7. This is research evidence,
+results and its adoption in Mobile Maia 2.7.0. This is research evidence,
 not Android release qualification.
 
 ## Three comparisons

@@ -97,7 +97,7 @@ def main():
     body=body.replace('<h3>Existing: En Croissant-derived rules</h3>',f'<h3>{OLD}</h3>')
     body=body.replace('En Croissant-derived', OLD).replace('Existing: ',OLD+': ').replace('Existing finds',OLD).replace('Existing detector PGN',OLD+' PGN').replace('>Existing<','>'+OLD+'<').replace('>Old finds<','>'+OLD+'<').replace('>New finds<','>'+NEW+'<')
     (ROOT/'web/article-body.html').write_text(body+'\n')
-    card=f'Mobile Maia is testing a new way to recognize brilliant moves. Compare En Croissant (adapted) with Open Brilly Finder on nine classics, 42 online games and an independent 27-game Ginger sample.'
+    card=f'Mobile Maia 2.7 recognizes brilliant moves with Open Brilly Finder. Compare En Croissant (adapted) with Open Brilly Finder on nine classics, 42 online games and an independent 27-game Ginger sample.'
     (ROOT/'web/index-card.json').write_text(json.dumps({'title':story['title'],'description':card},ensure_ascii=False,indent=2)+'\n')
     md=['# '+story['title'],'',*sum(([x,''] for x in copy['intro']),[]),copy['release'],'',
         '## The two detectors','', '**Existing: En Croissant-derived rules.** '+copy['old'],'',

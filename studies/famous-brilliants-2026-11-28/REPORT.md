@@ -4,7 +4,7 @@ Mobile Maia is a free, offline chess app for Android. Its game analysis marks br
 
 Our existing detector uses rules adapted from En Croissant, an open-source chess analysis app. We tested a replacement from our Open Brilly Finder project on classical games and two sets of online games.
 
-Planned for Mobile Maia 2.7; not yet in a published Android release.
+In Mobile Maia from version 2.7.0.
 
 ## The two detectors
 
@@ -124,7 +124,7 @@ These games were selected for their gallery brillies. Awards outside the gallery
 
 ## Our decision: Open Brilly Finder for 2.7
 
-We have chosen to adopt Open Brilly Finder for Mobile Maia 2.7. The gains are modest on the classics and larger in both online samples. It still misses some brilliant moves.
+We adopted Open Brilly Finder in Mobile Maia 2.7.0. The gains are modest on the classics and larger in both online samples. It still misses some brilliant moves.
 
 ## How we tested
 
